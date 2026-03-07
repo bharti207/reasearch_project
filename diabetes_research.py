@@ -120,3 +120,9 @@ model.fit(X_train, y_train)
 pred = model.predict(X_test)
 
 print("Normalization Accuracy:", accuracy_score(y_test, pred))
+
+
+from sklearn.metrics import confusion_matrix, classification_report
+
+print(confusion_matrix(y_test, pred))
+print(classification_report(y_test, pred))
